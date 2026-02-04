@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">exp 1</string>
+    <string name="rec">REC</string>
+    <string name="change_color">Change Colour</string>
+    <string name="change_size">Change Size</string>
+    <string name="change_background">Change Background</string>
+</resources>
